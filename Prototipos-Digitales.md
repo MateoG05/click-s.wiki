@@ -1,4 +1,4 @@
-# Interfaces 
+# prototipo de las Interfaces 
 
 <b><li>Carga</li></b>
 imagen de carga
