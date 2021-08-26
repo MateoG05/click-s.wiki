@@ -1,1 +1,1 @@
-ojo
+![mapa de navegacion ](https://user-images.githubusercontent.com/88781132/130890592-ab7e0eb0-e63a-4746-b8a2-f5a4ecfcb4ae.png)
