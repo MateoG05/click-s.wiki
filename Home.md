@@ -1,1 +1,1 @@
-Welcome to the click-s wiki!
+BIENVENIDOS A NUESTRO PROYECTO 
